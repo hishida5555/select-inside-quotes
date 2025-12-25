@@ -1,0 +1,25 @@
+{
+  "identifier": "p53d.select-inside-quotes",
+  "name": "Select Inside Quotes",
+  "organization": "p53*design",
+  "description": "Select the contents of quoted strings with a single command.",
+  "version": "1.0.0",
+  "categories": ["editing"],
+  "icon": "extension.png",
+  "main": "main.js",
+  "activationEvents": [
+    "onCommand:select-inside-quotes"
+  ],
+  "commands": {
+    "editor": [
+      {
+        "title": "Select Inside Quotes",
+        "paletteTitle": "Select Inside Quotes (', \", `)",
+        "command": "select-inside-quotes",
+        "when": "editorHasFocus",
+        "shortcut": "cmd-`"
+      }
+    ]
+  },
+  "bugs": "https://github.com/hishida5555/select-inside-quotes/issues"
+}
